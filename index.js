@@ -21,4 +21,8 @@ console.log(weight);
 //now data types in javascript
 //data types is used to define the type of data that a variable can hold. 
 
+let number = 24;
+string="Barshan Ghosh";
+boolean=true;
+undefined=undefined;
 
