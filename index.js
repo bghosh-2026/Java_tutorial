@@ -19,6 +19,6 @@ const weight = 70;
 console.log(weight);
 
 //now data types in javascript
-//data types is used to define the type of data that a variable can hold. there are 7 data types in javascript. they are:
+//data types is used to define the type of data that a variable can hold. 
 
 
