@@ -22,7 +22,19 @@ console.log(weight);
 //data types is used to define the type of data that a variable can hold. 
 
 let number = 24;
-string="Barshan Ghosh";
-boolean=true;
-undefined=undefined;
+let string = "Barshan Ghosh";
+let boolean = true;
+let undefinedValue = undefined;
+let nullValue = null;
+let bigIntValue = 1234567890123456789012345678901234567890n;
+let symbolValue = Symbol("Barshan Ghosh");
+console.log(number);
+console.log(string);
+console.log(boolean);
+console.log(undefinedValue);
+console.log(nullValue);
+console.log(bigIntValue);
+console.log(symbolValue);//symbol is a unique and immutable data type that can be used as an identifier for object properties. It is not a primitive data type like number, string, boolean, undefined, null, and bigInt. It is a special data type that is used to create unique identifiers for object properties.
+
+
 
