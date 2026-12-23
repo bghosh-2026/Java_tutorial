@@ -1,3 +1,5 @@
+//22 dec 2026
+
 console.log("Hello, World!");
 console.log("code with Barshan Ghosh");
 console.log("I love javascript!");
@@ -37,4 +39,44 @@ console.log(bigIntValue);
 console.log(symbolValue);//symbol is a unique and immutable data type that can be used as an identifier for object properties. It is not a primitive data type like number, string, boolean, undefined, null, and bigInt. It is a special data type that is used to create unique identifiers for object properties.
 
 
+//23 dec 2026
 
+//now objects
+
+const student = {
+   name: "Barshan Ghosh",
+   age:22,
+   cgpa:8.2,
+   isPass:true
+};
+console.log(student);
+
+// if i want to see individual data type
+console.log(typeof student["name"]);
+
+//now operators
+//Arithmetic operators
+let a = 10;
+let b = 5;
+console.log("a+b=" + (a + b));
+console.log("a-b=" + (a - b));
+console.log("a*b=" + (a * b));
+console.log("a/b=" + (a / b));
+console.log("a%b=" + (a % b));
+console.log("a**b=" + (a ** b));//10^5=100000
+
+//now assignment operators
+//+,+=, -=, *=, /=, %=, **=
+
+//now comparison operators
+console.log("a == b:" + (a == b));
+console.log("a != b:" + (a != b));
+console.log("a < b:" + (a < b));
+console.log("a > b:" + (a > b));
+console.log("a <= b:" + (a <= b));
+console.log("a >= b:" + (a >= b));
+
+//now logical operators
+console.log("cond1 && cond2:" + (a === 10 && b === 5));
+console.log("cond1 || cond2:" + (a > 10 || b === 5));
+console.log("!(10<5):" + !(a < b));
