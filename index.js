@@ -117,10 +117,76 @@ let result = (marks>30)?"pass":"fail";
 console.log(result);
 //prompt
 
-let num = prompt("Enter a number");
-if(num % 5 ===0){
-   console.log(num,"is a multiple of 5");
+// let num = prompt("Enter a number");
+// if(num % 5 ===0){
+//    console.log(num,"is a multiple of 5");
+// }
+// else{
+//    console.log(num,"is not a multiple of 5");
+// }
+
+//for loop
+
+for(let count = 1;count <=5;count++){
+   console.log("Barshan Ghosh");
 }
-else{
-   console.log(num,"is not a multiple of 5");
+
+//while loop
+
+let i=1;
+while(i<=5){
+   console.log("code with barshan");
+   i++;
 }
+
+//do while loop
+
+let j=1;
+do{
+   console.log("I love javascript");
+   j++;
+}while(j<=5);
+
+// for of loop
+
+let str= "apple";
+for(let i of str){
+   console.log("i=",i);
+}
+
+let size="Barshan";
+let length=0;
+for(let val of size){
+   console.log("val=",val);
+   length++;
+}
+console.log(length);
+
+//string methods
+let text = "Hello, World!";
+let newtext=text.toUpperCase();
+console.log(text);
+console.log(newtext);
+
+let school="      Kankuria High School        ";
+let newschool=school.trim();
+console.log(school);
+console.log(newschool);
+
+//practice
+let fullname=prompt("Enter your full name first");
+let user_name="@"+fullname+fullname.length;
+console.log(user_name);
+
+//now arrays
+
+let students=["barshan","tony","stark","steve"];
+
+console.log(students);
+console.log(students[0]);
+console.log(students[1]);
+console.log(students[2]);
+console.log(students[3]);
+console.log(students.length);
+students[0] = "pritam";
+console.log(students[0]);
