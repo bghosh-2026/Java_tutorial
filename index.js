@@ -80,3 +80,47 @@ console.log("a >= b:" + (a >= b));
 console.log("cond1 && cond2:" + (a === 10 && b === 5));
 console.log("cond1 || cond2:" + (a > 10 || b === 5));
 console.log("!(10<5):" + !(a < b));
+
+//24.12.2026
+//conditional statements
+// let age=25;
+// if(age>18){
+//    console.log("You are eligible to vote");
+// }
+//if else statement
+let rollno =101;
+if(rollno>100){
+   console.log(rollno,"you are eligible for section B");
+} else {
+   console.log(rollno,"you are eligible for section A");
+}
+
+//now else if statement
+
+let mode ="dark";
+let color;
+if(mode==="dark"){
+   color="black";
+} 
+else if(mode==="light"){
+   color="white";
+}
+else if(mode==="blue"){
+   color="blue";
+}
+else if(mode==="pink"){
+   color="pink";
+}
+//ternary operator
+let marks =50;
+let result = (marks>30)?"pass":"fail";
+console.log(result);
+//prompt
+
+let num = prompt("Enter a number");
+if(num % 5 ===0){
+   console.log(num,"is a multiple of 5");
+}
+else{
+   console.log(num,"is not a multiple of 5");
+}
